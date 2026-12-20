@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity | Meditation</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Login Section -->
+    <section id="loginSection" class="login-screen">
+        <div class="login-card">
+            <div class="brand-mark">ॐ</div>
+            <p class="eyebrow">WELCOME TO Meditation Web</p>
+            <h1>Find your inner peace.</h1>
+            <p class="muted">A little time for yourself can change your whole day.</p>
+
+            <form id="loginForm">
+                <label for="username">Username</label>
+                <input type="text" id="username"
+                    placeholder="Enter your username" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password"
+                    placeholder="Enter your password" required>
+
+                <button class="primary-btn full-btn" type="submit">
+                    Enter your space →
+                </button>
+            </form>
+
+            <p class="demo-note">
+                Demo login: Any username and password will work.
+            </p>
+        </div>
+    </section>
+
+    <!-- Main Application -->
+    <div id="appSection" class="app-shell hidden">
+
+        <header class="topbar">
+            <a href="#" class="brand" data-page="homeSection">
+                <span class="brand-icon">ॐ</span> Meditation
+            </a>
+
+            <nav class="nav-links">
+                <button class="nav-link active" data-page="homeSection">Home</button>
+                <button class="nav-link" data-page="timerSection">Meditate</button>
+                <button class="nav-link" data-page="historySection">History</button>
+                <button class="nav-link" data-page="feedbackSection">Feedback</button>
+            </nav>
+
+            <div class="user-actions">
+                <span id="welcomeUser" class="welcome-user"></span>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+        </header>
+
+        <main>
+
+            <!-- Home Section -->
+            <section id="homeSection" class="page-section">
+
+                <div class="hero">
+                    <div class="hero-content">
+                        <p class="eyebrow light">BREATHE • RELAX • REPEAT</p>
+
+                        <h1>Make room for <em>stillness.</em></h1>
+
+                        <p>
+                            Slow down, breathe deeply, and reconnect
+                            with the calm that is already within you.
+                        </p>
+
+                        <button class="primary-btn" data-page="timerSection">
+                            Start Meditation →
+                        </button>
+                    </div>
+
+                    <div class="hero-note">
+                        ✦ Your daily moment of peace
+                    </div>
+                </div>
+
+                <section class="intro-section">
+                    <div class="section-heading">
+                        <p class="eyebrow">A SIMPLE PRACTICE</p>
+                        <h2>Take a breath. Begin again.</h2>
+                        <p>There is no perfect way to meditate. Just begin where you are.</p>
+                    </div>
+
+                    <div class="steps-grid">
+                        <article class="step-card">
+                            <span class="step-number">01</span>
+                            <div class="step-icon">☁</div>
+                            <h3>Get comfortable</h3>
+                            <p>Find a quiet place, sit comfortably, and relax your shoulders.</p>
+                        </article>
+
+                        <article class="step-card">
+                            <span class="step-number">02</span>
+                            <div class="step-icon">◉</div>
+                            <h3>Focus on breathing</h3>
+                            <p>Take slow breaths. Notice the air moving in and out.</p>
+                        </article>
+
+                        <article class="step-card">
+                            <span class="step-number">03</span>
+                            <div class="step-icon">✧</div>
+                            <h3>Be present</h3>
+                            <p>When your mind wanders, gently bring your attention back.</p>
+                        </article>
+                    </div>
+                </section>
+
+            </section>
+
+            <!-- Meditation Timer Section -->
+            <section id="timerSection" class="page-section hidden">
+
+                <div class="timer-hero">
+                    <div class="timer-panel">
+
+                        <p class="eyebrow light">YOUR QUIET MOMENT</p>
+                        <h1>Meditation Timer</h1>
+
+                        <p class="timer-subtitle">
+                            Settle in, breathe, and take this time for yourself.
+                        </p>
+
+                        <div id="timerDisplay" class="timer-display">
+                            00:00:00
+                        </div>
+
+                        <div class="timer-actions">
+                            <button id="startPauseBtn" class="primary-btn">
+                                Start
+                            </button>
+
+                            <button id="stopBtn" class="secondary-btn" disabled>
+                                Stop
+                            </button>
+
+                            <button id="resetBtn" class="secondary-btn" disabled>
+                                Reset
+                            </button>
+
+                            <button id="saveBtn" class="secondary-btn" disabled>
+                                Save Session
+                            </button>
+                        </div>
+
+                        <!-- Music Controls -->
+                        <div class="music-box">
+
+                            <div class="music-copy">
+                                <span class="music-icon">♫</span>
+
+                                <div>
+                                    <strong>Meditation Music</strong>
+                                    <small>Only plays here, when you choose</small>
+                                </div>
+                            </div>
+
+                            <button id="musicToggleBtn" class="music-btn"
+                                type="button">
+                                ▶ Play Music
+                            </button>
+
+                            <audio id="meditationAudio" loop preload="none">
+                                <source src="audio/meditation-music.mp3"
+                                    type="audio/mpeg">
+                            </audio>
+
+                        </div>
+
+                        <p id="timerMessage" class="timer-message"></p>
+
+                    </div>
+                </div>
+
+                <div class="timer-tip">
+                    ✦ Relax your jaw, soften your shoulders, and breathe naturally.
+                </div>
+
+            </section>
+
+            <!-- History Section -->
+            <section id="historySection" class="page-section hidden content-page">
+
+                <div class="page-heading">
+                    <p class="eyebrow">YOUR JOURNEY</p>
+                    <h1>Meditation History</h1>
+                    <p>Every quiet minute counts.</p>
+                </div>
+
+                <div class="content-card">
+
+                    <div class="card-heading">
+                        <h2>Saved Sessions</h2>
+                        <button id="clearHistoryBtn" class="text-btn">
+                            Clear History
+                        </button>
+                    </div>
+
+                    <div id="historyList">
+                        <p class="empty-state">No sessions saved yet.</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Feedback Section -->
+            <section id="feedbackSection" class="page-section hidden content-page">
+
+                <div class="page-heading">
+                    <p class="eyebrow">HELP US GROW</p>
+                    <h1>Your thoughts matter.</h1>
+                    <p>Share your experience with us.</p>
+                </div>
+
+                <div class="feedback-layout">
+
+                    <form id="feedbackForm" class="content-card feedback-form">
+
+                        <h2>Send Feedback</h2>
+
+                        <label for="feedbackMessage">Your Message</label>
+
+                        <textarea id="feedbackMessage"
+                            rows="6"
+                            placeholder="Write your feedback here..."
+                            required></textarea>
+
+                        <button class="primary-btn" type="submit">
+                            Submit Feedback →
+                        </button>
+
+                        <p id="feedbackStatus" class="form-status"></p>
+
+                    </form>
+
+                    <div class="content-card previous-feedback">
+                        <h2>Previous Feedback</h2>
+                        <div id="feedbackList">
+                            <p class="empty-state">No feedback available.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <span>ॐ Meditation</span>
+            <p>Make a little space for peace every day.</p>
+        </footer>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
